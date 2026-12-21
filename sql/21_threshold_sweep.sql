@@ -1,0 +1,5 @@
+SELECT * FROM backtest_thr(DATE '2011-09-10', 1.5)
+UNION ALL SELECT * FROM backtest_thr(DATE '2011-09-10', 2.0)
+UNION ALL SELECT * FROM backtest_thr(DATE '2011-09-10', 3.0)
+UNION ALL SELECT * FROM backtest_thr(DATE '2011-09-10', 4.0)
+UNION ALL SELECT * FROM backtest_thr(DATE '2011-09-10', 6.0);

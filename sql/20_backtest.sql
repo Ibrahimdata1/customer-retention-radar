@@ -1,0 +1,1 @@
+SELECT * FROM backtest_asof(DATE '2011-09-10');
